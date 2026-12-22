@@ -66,7 +66,7 @@ export function Footer() {
       </div>
       <div className="container-x mt-10 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
         <p>© {new Date().getFullYear()} Upsala. Agua mineral natural. Todos los derechos reservados.</p>
-        <p>Promociones válidas para clientes nuevos en zonas con cobertura.</p>
+        <p>Dispenser de regalo para clientes nuevos en zonas con cobertura.</p>
       </div>
     </footer>
   );

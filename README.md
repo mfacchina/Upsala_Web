@@ -84,7 +84,7 @@ El pixel es **Upsala CAPI (2272461290182516)**, cargado por defecto en `src/lib/
 
 ### Formulario y confirmación por WhatsApp
 
-El formulario principal pide barrio (con el día de reparto al instante), cantidad de bidones de 20 y 12 L (hasta 4 de cada uno) con calculadora del primer pedido, nombre, apellido, celular, email, DNI/CUIL/CUIT (7, 8 u 11 números; la app guarda en `cuit` solo el CUIL/CUIT, el DNI va en el comentario), dirección (y piso/timbre si es departamento), horario preferido y comentarios. Precios y regla de la promo en `src/lib/order.ts`: 50% en **un solo bidón** del primer pedido, sobre uno de 20 L si hay; si no, sobre uno de 12 L.
+El formulario principal pide barrio (con el día de reparto al instante), cantidad de bidones de 20 y 12 L (hasta 4 de cada uno) con calculadora del primer pedido, nombre, apellido, celular, email, DNI/CUIL/CUIT (7, 8 u 11 números; la app guarda en `cuit` solo el CUIL/CUIT, el DNI va en el comentario), dirección (y piso/timbre si es departamento), horario preferido y comentarios. Precios en `src/lib/order.ts`: desde el 22/12/2026 no hay descuento; precio de lista y el dispenser natural de regalo con el primer pedido (el mensaje dice "Total primer pedido: $ X (dispenser de regalo)").
 
 Al tocar **Confirmar pedido por WhatsApp** el registro se guarda en la app (Clientes > Nuevos Web) y en la misma pestaña se abre el WhatsApp de **ventas** (`WHATSAPP_ORDERS` = 11 3449-5488, lo atiende el bot) con todo el pedido escrito; la persona solo toca Enviar. Si la app no responde, igual abre WhatsApp con el mensaje completo. Los formularios de dispenser y revendedores hacen lo mismo. El WhatsApp de gestión (11 7065-8458) solo se muestra en el footer.
 

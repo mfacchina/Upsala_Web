@@ -1,7 +1,7 @@
 // Calculadora del primer pedido. Precios y regla de la promo en un solo lugar.
 //
-// Promo de bienvenida: 50% en UN solo bidon del primer pedido. Si el pedido tiene
-// bidones de 20 L, el descuento va sobre uno de 20 L; si solo tiene de 12 L, sobre uno de 12 L.
+// Desde el 22/12/2026 no hay descuento: precio de lista y el dispenser natural va de regalo
+// con el primer pedido (discountLabel lo informa; discount queda en 0).
 import { PRODUCTS } from "./content";
 import { ars } from "./site";
 
@@ -33,16 +33,16 @@ export function computeOrder(q: Quantities): OrderSummary {
     { label: "Bidón 12 L", qty: q.b12, unit: PRICE.b12, subtotal: q.b12 * PRICE.b12 },
   ].filter((l) => l.qty > 0);
   const subtotal = lines.reduce((s, l) => s + l.subtotal, 0);
-  const discountOn = q.b20 > 0 ? "b20" : q.b12 > 0 ? "b12" : null;
-  const discount = discountOn ? PRICE[discountOn] / 2 : 0;
+  const units = q.b20 + q.b12;
+  const discount = 0;
   return {
     lines,
     subtotal,
     discount,
-    discountLabel: discountOn ? `50% en 1 bidón de ${discountOn === "b20" ? "20" : "12"} L` : null,
+    discountLabel: units > 0 ? "dispenser de regalo" : null,
     total: subtotal - discount,
     nextTotal: subtotal,
-    units: q.b20 + q.b12,
+    units,
     text: lines.map((l) => `${l.qty} × ${l.label}`).join(", "),
   };
 }

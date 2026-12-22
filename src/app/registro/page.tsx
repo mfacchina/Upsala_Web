@@ -8,7 +8,7 @@ import { PRICE, ars } from "@/lib/order";
 
 export const metadata: Metadata = {
   title: "Registrate y recibí agua mineral natural en tu casa",
-  description: "Completá tus datos, elegí tu barrio y te confirmamos al instante si tenemos cobertura. 50% de descuento en tu primer bidón.",
+  description: "Completá tus datos, elegí tu barrio y te confirmamos al instante si tenemos cobertura. Dispenser de regalo con tu primer pedido.",
   alternates: { canonical: "/registro/" },
 };
 

@@ -2,7 +2,7 @@
 
 import { motion } from "motion/react";
 import { Check, Reveal, SectionHeading, WhatsAppIcon } from "./ui";
-import { PRODUCTS, PROMO } from "@/lib/content";
+import { PRODUCTS } from "@/lib/content";
 import { ars, asset, waUrl } from "@/lib/site";
 
 export function Products() {
@@ -64,7 +64,7 @@ export function Products() {
         </div>
 
         <Reveal className="mt-6 text-center text-xs text-ink-900/50">
-          {PRODUCTS.priceNote} {PROMO.badge}: {PROMO.title.toLowerCase()}.
+          {PRODUCTS.priceNote}
         </Reveal>
 
         {/* posicionamiento de precio */}

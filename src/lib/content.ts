@@ -11,9 +11,9 @@ export const NAV_LINKS = [
 
 /** Promocion de bienvenida. Cambiar aca si cambia la campania. */
 export const PROMO = {
-  badge: "Promo de bienvenida",
-  title: "50% en tu primer bidón",
-  text: "Tu primer bidón a mitad de precio por darte de alta como cliente nuevo.",
+  badge: "Clientes nuevos",
+  title: "Dispenser de regalo",
+  text: "Con tu primer pedido te regalamos el dispenser natural. Precio de lista, sin letra chica.",
 };
 
 export const HERO = {
@@ -25,7 +25,7 @@ export const HERO = {
   secondaryCta: "Escribir por WhatsApp",
   trust: "Más de 15 años llevando agua mineral natural a hogares y oficinas.",
   chips: [
-    { label: "Promo", value: "50% en el primer bidón" },
+    { label: "De regalo", value: "Dispenser con tu primer pedido" },
     { label: "Sin mínimos", value: "Ni contratos" },
     { label: "Reparto", value: "A domicilio en CABA" },
   ],
@@ -65,7 +65,7 @@ export const PRODUCTS = {
   eyebrow: "Dos tamaños",
   title: "Bidones de 12 y 20 litros",
   text: "Retornables, livianos de manejar y siempre con recambio: te dejamos uno lleno y nos llevamos el vacío.",
-  priceNote: "Precio final por bidón, IVA incluido. Con la promo de bienvenida, el primer bidón sale a la mitad.",
+  priceNote: "Precio final por bidón, IVA incluido. Con tu primer pedido, el dispenser natural va de regalo.",
   /** Posicionamiento de precio: hay mas caras y mas baratas; lo que se paga es agua mineral natural. */
   pricing: {
     title: "Hay agua más barata y agua más cara. La diferencia es qué estás pagando.",
@@ -184,7 +184,7 @@ export const STEPS = {
   items: [
     {
       title: "Armás tu pedido",
-      text: "Elegís tu barrio y ves al instante qué día pasamos. Elegís cuántos bidones querés y la calculadora te muestra el total con el 50% de bienvenida.",
+      text: "Elegís tu barrio y ves al instante qué día pasamos. Elegís cuántos bidones querés y la calculadora te muestra el total, con el dispenser de regalo.",
     },
     {
       title: "Lo confirmás por WhatsApp",
@@ -226,7 +226,7 @@ export const SERVICE = {
     {
       key: "precio",
       title: "Precio claro",
-      text: "Bidón de 20\u00a0L $\u00a09.700 y de 12\u00a0L $\u00a07.250, precio final. En tu primer pedido, un bidón va al 50%.",
+      text: "Bidón de 20\u00a0L $\u00a09.700 y de 12\u00a0L $\u00a07.250, precio final. Con tu primer pedido, el dispenser natural va de regalo.",
     },
     {
       key: "minimo",
@@ -254,7 +254,7 @@ export const REGISTER = {
   confirmTitle: "¡Listo! Ahora confirmá por WhatsApp",
   confirmText: "Tocá el botón: se abre WhatsApp con tus datos ya escritos, lo enviás y coordinamos la entrega de tu primer bidón.",
   confirmHint: "Tus datos ya nos llegaron. Si no tenés WhatsApp a mano, igual te contactamos nosotros.",
-  successCovered: "Te escribimos por WhatsApp a la brevedad para coordinar tu primera entrega y aplicar el 50% en tu primer bidón.",
+  successCovered: "Te escribimos por WhatsApp a la brevedad para coordinar tu primera entrega con el dispenser de regalo.",
   successNotCovered:
     "Todavía no tenemos reparto en tu barrio, pero guardamos tus datos: en cuanto lleguemos te avisamos.",
   privacy: "Tus datos son confidenciales y solo los usamos para coordinar tu entrega.",
@@ -307,7 +307,7 @@ export const FAQ = [
   },
   {
     q: "¿Cuánto sale el primer pedido?",
-    a: "El bidón de 20\u00a0L sale $\u00a09.700 y el de 12\u00a0L $\u00a07.250. En tu primer pedido, un bidón va al 50%: el formulario te calcula el total antes de confirmar.",
+    a: "El bidón de 20\u00a0L sale $\u00a09.700 y el de 12\u00a0L $\u00a07.250. Con tu primer pedido te regalamos el dispenser natural. El formulario te calcula el total antes de confirmar.",
   },
   {
     q: "¿Tengo que estar en casa?",

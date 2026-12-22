@@ -354,18 +354,16 @@ export function RegisterForm() {
                     <span className="whitespace-nowrap">{ars(l.subtotal)}</span>
                   </div>
                 ))}
-                {order.discount > 0 && (
-                  <div className="flex justify-between gap-3 text-sm font-semibold text-aqua-300">
-                    <span>Bienvenida: {order.discountLabel}</span>
-                    <span className="whitespace-nowrap">− {ars(order.discount)}</span>
-                  </div>
-                )}
+                <div className="flex justify-between gap-3 text-sm font-semibold text-aqua-300">
+                  <span>🎁 Dispenser natural</span>
+                  <span className="whitespace-nowrap">De regalo</span>
+                </div>
                 <div className="mt-2 flex items-end justify-between border-t border-white/10 pt-2">
                   <span className="text-sm text-white/75">Total primer pedido</span>
                   <span className="whitespace-nowrap font-display text-3xl font-extrabold">{ars(order.total)}</span>
                 </div>
                 <p className="mt-1 text-xs text-white/50">
-                  Pedidos siguientes con la misma cantidad: {ars(order.nextTotal)}. Pagás al recibir, en efectivo o transferencia.
+                  Precio de lista, el mismo en cada pedido. Pagás al recibir, en efectivo o transferencia.
                 </p>
               </div>
             </motion.div>
