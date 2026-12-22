@@ -1,0 +1,7 @@
+:HL["/_next/static/media/586e57b3d60ee73a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7b0b24f36b1a6d0b-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/4cee2a07ea65beeb.css","style"]
+:HL["/img/logo-azul.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"registro","h":96,"c":"$Q2"}]]
+0:{"b":"64l1b76BgWHAx_68Pu0qY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
